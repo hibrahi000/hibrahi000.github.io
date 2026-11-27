@@ -49,6 +49,42 @@ export const PROJECTS_DATA: ProjectItem[] = [
     ],
     featuredSimulator: true,
   },
+  {
+    id: 'annuities-payout',
+    title: 'Annuities Payout & Amortization Engine',
+    subtitle: 'High-Accuracy Financial Calculation & Policy Payout Pipeline with PostgreSQL Persistence',
+    status: 'Production Architecture • FinTech System',
+    category: 'Financial Engineering & Backend Microservice',
+    repositoryUrl: 'https://github.com/hibrahi000/annuities-payout',
+    summary:
+      'High-precision financial microservice built in TypeScript, Node.js, Express, and PostgreSQL. Implements deterministic annuity amortization schedules using periodic interest rate compounding, strict integer-cent currency arithmetic to eliminate IEEE 754 floating-point drift, zero-interest edge case handling, and final-period cent balance reconciliation to zero.',
+    highlights: [
+      {
+        anchor: 'Integer-Cent Currency Math:',
+        detail:
+          'Eliminates floating-point rounding errors across high-frequency financial disbursements by executing all principal, interest, and payout calculations in integer cents.',
+      },
+      {
+        anchor: 'Periodic Compounding & Amortization:',
+        detail:
+          'Computes exact payout schedules across Monthly, Quarterly, and Annual frequencies with period-by-period interest deduction, principal reduction, and remaining balance tracking.',
+      },
+      {
+        anchor: 'Resilient API & Database Persistence:',
+        detail:
+          'Modular Express routing, defensive input validation with typed HTTP error contracts, and ACID-compliant PostgreSQL integration for policy and payout history.',
+      },
+    ],
+    techStack: [
+      'Node.js',
+      'TypeScript',
+      'Express.js',
+      'PostgreSQL',
+      'Financial Mathematics',
+      'REST APIs',
+      'Docker',
+    ],
+  },
 ];
 
 export const FITCHECK_GARMENT_PRESETS: Record<FitCheckGarmentKey, FitCheckGarmentPreset> = {

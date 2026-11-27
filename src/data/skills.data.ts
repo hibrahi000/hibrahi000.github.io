@@ -127,6 +127,14 @@ export const SKILLS_DATA: SkillItem[] = [
 
   // Backend & Architecture
   {
+    name: 'AWS (EC2, ECS, Lambda, S3, RDS)',
+    category: 'backend-architecture',
+    categoryLabel: 'Backend & Architecture',
+    level: 'Core',
+    context: 'Cloud-native services, serverless compute, containerized deployments & managed databases',
+    isPrimarySpotlight: true,
+  },
+  {
     name: 'GraphQL (Apollo Federation)',
     category: 'backend-architecture',
     categoryLabel: 'Backend & Architecture',
