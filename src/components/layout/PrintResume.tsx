@@ -18,7 +18,7 @@ export const PrintResume: React.FC = () => {
           {PROFILE_DATA.name}
         </h1>
         <p className="text-xs font-medium text-gray-700 mt-0.5">
-          {PROFILE_DATA.contact.phone} | {PROFILE_DATA.contact.email} |{' '}
+          {PROFILE_DATA.location} | {PROFILE_DATA.contact.phone} | {PROFILE_DATA.contact.email} |{' '}
           {PROFILE_DATA.contact.linkedinHandle} | {PROFILE_DATA.contact.githubHandle}
         </p>
       </header>

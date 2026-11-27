@@ -64,7 +64,7 @@ All portfolio data is stored in `src/data/`:
 - `src/data/profile.data.ts` — Bio, contact links, and summary metrics
 - `src/data/experience.data.ts` — Work history, bullet points, and tech tags
 - `src/data/skills.data.ts` — Technical skills grouped by domain
-- `src/data/projects.data.ts` — Featured projects and interactive FitCheck sizing presets
+- `src/data/projects.data.ts` — Featured engineering systems (`FitCheck` & `Annuities Payout`)
 - `src/data/education.data.ts` — Degree and coursework details
 
 Updating any file in `src/data/` automatically updates both the web view and the printable resume layout (`src/components/layout/PrintResume.tsx`).

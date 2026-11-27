@@ -87,28 +87,30 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       {
         anchor: 'Rapid Core API Ownership:',
         description:
-          'Assumed sole ownership of critical backend APIs handling resume processing, security clearance verification, and candidate matching for a high-security military job application portal serving 1M+ active users within two weeks of onboarding.',
+          'Assumed full ownership of critical backend APIs within two weeks of onboarding following a senior engineer departure; stabilized Hapi.js, Express.js, TypeScript, and React/Redux services handling resume processing, security clearance verification, and candidate matching for a high-security military job portal serving 1M+ active users.',
         impactTag: '1M+ Active Users',
       },
       {
         anchor: '70% API Latency Reduction:',
         description:
-          'Engineered a 70% reduction in API response times (dropping latency from 800ms to 240ms) by diagnosing and eradicating deep N+1 query patterns within PostgreSQL database calls; implemented batching strategies and optimized Express.js routing logic.',
+          'Optimized backend API response times by 70% (reducing average latency from 800ms to 240ms) by diagnosing and eliminating N+1 query patterns in PostgreSQL candidate status lookups, implementing batch SQL queries, and refactoring Node.js and Express.js route handlers.',
         impactTag: '800ms → 240ms',
       },
       {
         anchor: 'Security Hardening & OpenAPI Standardization:',
         description:
-          'Standardized platform documentation by mapping all endpoints via Swagger/OpenAPI, hardening document upload pipelines through secure JWT/OAuth 2.0 flows, and implementing defensive error-handling mechanisms that dropped production incident tickets by over 30%.',
+          'Standardized RESTful API documentation across all endpoints using Swagger/OpenAPI, hardened document upload pipelines with OAuth 2.0 and JWT authentication, and implemented structured error handling that reduced production incident tickets by over 30%.',
         impactTag: '-30% Incidents',
       },
     ],
     technologies: [
       'Node.js',
       'Express.js',
+      'Hapi.js',
       'TypeScript',
       'PostgreSQL',
       'React',
+      'Redux',
       'OAuth 2.0 / JWT',
       'Swagger / OpenAPI',
       'SQL Query Tuning',
@@ -167,19 +169,19 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       {
         anchor: 'Enterprise IoT Safety Engine:',
         description:
-          'Developed a Python/SQLAlchemy backend engine for an enterprise IoT industrial worker safety posture-tracking dashboard deployed across a strategic Walmart partnership serving 10,000+ active industrial workers.',
+          'Developed a Python and SQLAlchemy backend engine for an enterprise IoT worker safety posture-tracking dashboard deployed across a Walmart partnership supporting 50+ operations managers and 10,000+ active industrial workers.',
         impactTag: '10K+ IoT Workers',
       },
       {
         anchor: 'High-Throughput Sensor Ingestion APIs:',
         description:
-          'Designed scalable RESTful APIs optimized for high-throughput IoT sensor data ingestion and real-time streaming analytics processing.',
+          'Designed scalable RESTful APIs and PostgreSQL data models optimized for high-throughput IoT sensor data ingestion and real-time streaming posture analytics.',
       },
       {
         anchor: 'Docker & Pytest CI/CD Automation:',
         description:
-          'Automated development deployment workflows by building custom CI/CD pipelines using Docker and Pytest, slashing continuous integration overhead by 60% and shortening QA lifecycles.',
-        impactTag: '-60% CI Overhead',
+          'Automated build, test, and deployment workflows by building CI/CD pipelines with Docker and Pytest, cutting deployment time by 60% and reducing QA overhead by 35%.',
+        impactTag: '-60% Deploy Time',
       },
     ],
     technologies: [
