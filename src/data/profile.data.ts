@@ -14,7 +14,7 @@ export const PROFILE_DATA: ProfileData = {
   headline: 'Software Engineer — Backend, Distributed Systems & Full Stack',
   targetRoles: 'Mid-Level to Senior Software Engineer (Backend / Full Stack)',
   location: 'Suwanee, GA',
-  availability: 'Open to Mid-Level & Senior Roles (Georgia, 100% Remote US, Nationwide)',
+  availability: 'Open to Mid-Level & Senior Roles • Georgia, Remote (US) & Relocation',
   yearsOfExperience: '7+ Years',
   summary:
     'Software Engineer with 7+ years of experience specializing in high-scale backend engineering, distributed systems, and core platform tooling across Node.js, TypeScript, Java/Spring Boot, and Federated GraphQL architectures. Proven track record of designing platform-standard software infrastructure adopted across 8+ engineering teams at American Express, securing Tier 0 platforms serving millions of users. Expert in performance optimization, having cut API latency by 70% at BAE Systems, and executing zero-downtime microservices migrations. Collaborative technical contributor who drives end-to-end feature ownership, builds robust test automation frameworks, and eliminates cross-team knowledge silos.',

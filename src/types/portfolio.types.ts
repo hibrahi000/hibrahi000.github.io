@@ -85,28 +85,6 @@ export interface SkillItem {
   isPrimarySpotlight?: boolean;
 }
 
-export type FitCheckGarmentKey = 'hoodie' | 'oxford' | 'trouser';
-export type FitPreferenceKey = 'tailored' | 'regular' | 'relaxed';
-
-export interface FitCheckGarmentPreset {
-  key: FitCheckGarmentKey;
-  title: string;
-  brand: string;
-  fabricSpec: string;
-  ocrConfidence: string;
-  garmentMatrix: Record<string, { chest: number; shoulder: number; length: number }>;
-}
-
-export interface ArchitectureNode {
-  id: string;
-  layer: string;
-  title: string;
-  tech: string;
-  latencyMetric: string;
-  summary: string;
-  specs: string[];
-}
-
 export interface ProjectItem {
   id: string;
   title: string;
@@ -120,7 +98,6 @@ export interface ProjectItem {
     detail: string;
   }[];
   techStack: string[];
-  featuredSimulator?: boolean;
 }
 
 export interface EducationItem {

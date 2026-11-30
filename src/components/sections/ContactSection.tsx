@@ -35,7 +35,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
         <SectionHeader
           eyebrow="05 • Contact"
           title="Get in Touch"
-          subtitle="Open to Mid-Level and Senior Software Engineer roles (Backend, Distributed Systems, and Full Stack) in New York, NY or Remote/Hybrid."
+          subtitle={`Open to Mid-Level and Senior Software Engineer roles (Backend, Distributed Systems, and Full Stack) — based in ${PROFILE_DATA.location} and open to Remote (US), Hybrid, and Relocation.`}
           rightSlot={
             <Button onClick={onPrintResume} variant="primary" size="md">
               <FileDown className="w-4 h-4" />

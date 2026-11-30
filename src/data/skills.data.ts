@@ -4,7 +4,7 @@ export const SKILL_CATEGORIES: SkillCategoryMeta[] = [
   {
     id: 'all',
     label: 'All Capabilities',
-    shortLabel: 'All (42)',
+    shortLabel: 'All (43)',
     description: 'Complete full-stack & distributed backend engineering toolkit.',
   },
   {

@@ -60,7 +60,7 @@ export const SkillsSection: React.FC = () => {
               </div>
             </div>
             <Badge variant="cyan" mono>
-              8 Primary Pillars
+              {spotlightSkills.length} Primary Pillars
             </Badge>
           </div>
 

@@ -55,7 +55,7 @@
     <path d="M15 18L22 24L15 30M25 30H33" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 
     <text x="64" y="22" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3">Hashmat Ibrahimi</text>
-    <text x="64" y="42" fill="#86868B" font-family="'SF Mono', 'JetBrains Mono', monospace" font-size="13" font-weight="500">NEW YORK, NY  •  7+ YEARS EXPERIENCE</text>
+    <text x="64" y="42" fill="#86868B" font-family="'SF Mono', 'JetBrains Mono', monospace" font-size="13" font-weight="500">SUWANEE, GA  •  REMOTE &amp; RELOCATION  •  7+ YEARS EXPERIENCE</text>
 
     <!-- Status Pill (Top Right) -->
     <rect x="758" y="6" width="266" height="36" rx="18" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.2"/>
@@ -98,7 +98,7 @@
       <text x="118" y="29" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', 'JetBrains Mono', monospace" font-size="15" font-weight="700">hibrahi000.github.io</text>
 
       <text x="256" y="29" fill="#86868B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="15" font-weight="500">
-        PostgreSQL  •  Express.js  •  Microservices  •  React
+        AWS  •  PostgreSQL  •  Express.js  •  React
       </text>
     </g>
   </g>
