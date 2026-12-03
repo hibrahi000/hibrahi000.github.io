@@ -137,7 +137,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   onClick={() => handleNavClick(item.id)}
                   className={`px-3.5 py-1.5 rounded-full text-xs font-medium transition-all duration-200 ${
                     isActive
-                      ? 'apple-nav-active bg-apple-blue text-white shadow-[0_2px_12px_rgba(0,113,227,0.45)]'
+                      ? 'apple-nav-active bg-apple-blue text-white shadow-[0_2px_12px_rgba(15,118,82,0.45)]'
                       : 'text-apple-gray-300 hover:text-white hover:bg-white/[0.05]'
                   }`}
                 >
@@ -256,7 +256,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   onClick={() => handleNavClick(item.id)}
                   className={`w-full text-left px-4 py-3 rounded-xl text-sm font-medium transition-all flex items-center justify-between ${
                     isActive
-                      ? 'apple-nav-active bg-apple-blue text-white shadow-[0_2px_12px_rgba(0,113,227,0.35)]'
+                      ? 'apple-nav-active bg-apple-blue text-white shadow-[0_2px_12px_rgba(15,118,82,0.35)]'
                       : 'text-apple-gray-300 hover:bg-white/[0.05] hover:text-white active:bg-white/[0.08]'
                   }`}
                 >

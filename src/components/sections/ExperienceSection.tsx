@@ -68,7 +68,7 @@ export const ExperienceSection: React.FC = () => {
                 aria-hidden="true"
                 className={`hidden md:flex absolute -left-[29px] top-8 w-4 h-4 rounded-full items-center justify-center border-2 transition-colors ${
                   role.isCurrentOrRecent
-                    ? 'bg-apple-black border-apple-azure shadow-[0_0_12px_rgba(41,151,255,0.8)]'
+                    ? 'bg-apple-black border-apple-azure shadow-[0_0_12px_rgba(16,185,129,0.8)]'
                     : 'bg-apple-black border-white/30 group-hover:border-apple-azure'
                 }`}
               >

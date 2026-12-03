@@ -4,7 +4,7 @@ export const SKILL_CATEGORIES: SkillCategoryMeta[] = [
   {
     id: 'all',
     label: 'All Capabilities',
-    shortLabel: 'All (43)',
+    shortLabel: 'All (46)',
     description: 'Complete full-stack & distributed backend engineering toolkit.',
   },
   {
@@ -122,16 +122,30 @@ export const SKILLS_DATA: SkillItem[] = [
     category: 'languages-frameworks',
     categoryLabel: 'Languages & Frameworks',
     level: 'Production',
-    context: 'IoT worker safety analytics backend (StrongArm Technologies)',
+    context: 'FastAPI OCR/Vision microservice (FitCheck) & IoT worker safety analytics backend (StrongArm)',
+  },
+  {
+    name: 'FastAPI',
+    category: 'languages-frameworks',
+    categoryLabel: 'Languages & Frameworks',
+    level: 'Production',
+    context: 'Asynchronous Python OCR & OpenAI Vision size-chart extraction microservice (FitCheck)',
+  },
+  {
+    name: 'React Native (Expo)',
+    category: 'languages-frameworks',
+    categoryLabel: 'Languages & Frameworks',
+    level: 'Production',
+    context: 'Cross-platform iOS, Android & Web apparel fit prediction client (FitCheck)',
   },
 
   // Backend & Architecture
   {
-    name: 'AWS (EC2, ECS, Lambda, S3, RDS)',
+    name: 'AWS (EC2, ECS, Lambda, S3, RDS, CloudWatch)',
     category: 'backend-architecture',
     categoryLabel: 'Backend & Architecture',
     level: 'Core',
-    context: 'Cloud-native services, serverless compute, containerized deployments & managed databases',
+    context: 'Cloud-native services, serverless compute, containerized deployments, observability & managed databases',
     isPrimarySpotlight: true,
   },
   {
@@ -243,6 +257,13 @@ export const SKILLS_DATA: SkillItem[] = [
     level: 'Production',
     context: 'Python ORM engine powering industrial IoT worker safety analytics for 10K+ workers',
   },
+  {
+    name: 'Redis',
+    category: 'databases-orms',
+    categoryLabel: 'Databases & ORMs',
+    level: 'Production',
+    context: 'In-memory caching and asynchronous job coordination for OCR ingestion workflows (FitCheck)',
+  },
 
   // Testing & CI/CD
   {
@@ -330,6 +351,13 @@ export const SKILLS_DATA: SkillItem[] = [
     categoryLabel: 'Security & Monitoring',
     level: 'Core',
     context: 'Custom ISO 3166-1 GraphQL scalars preventing address mutation vulnerabilities',
+  },
+  {
+    name: 'Zod',
+    category: 'security-monitoring',
+    categoryLabel: 'Security & Monitoring',
+    level: 'Production',
+    context: 'Runtime TypeScript schema validation middleware factories at Express API boundaries',
   },
   {
     name: 'Secure Coding Standards (KYC Compliance)',

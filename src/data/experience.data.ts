@@ -6,7 +6,7 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
     company: 'American Express',
     role: 'Software Engineer',
     location: 'New York, NY',
-    period: 'Aug 2022 – Jan 2026',
+    period: 'August 2022 – January 2026',
     domain: 'fintech',
     domainLabel: 'Tier-0 Enterprise Fintech',
     isCurrentOrRecent: true,
@@ -20,41 +20,31 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       {
         anchor: 'ISO 3166-1 GraphQL Scalar Standard:',
         description:
-          'Architected and implemented a custom GraphQL scalar for ISO 3166-1 country/subdivision validation on a legacy ES5 core subgraph codebase; eliminated critical data integrity vulnerabilities in customer address mutations and established a platform-wide validation standard adopted by 8+ federated engineering teams to support international KYC compliance for expansion into the UK, India, and France.',
+          'Architected a custom GraphQL scalar (Node.js, Apollo Federation) for ISO 3166-1 address validation, adopted by 8+ federated teams to support UK, India, and France KYC compliance.',
         impactTag: '8+ Teams Standard',
       },
       {
-        anchor: 'Java/Spring Boot Snapshot Framework:',
+        anchor: 'Java/Spring Boot Snapshot Utility:',
         description:
-          'Engineered a high-performance Java/Spring Boot snapshot testing framework utility utilizing Jackson for recursive schema traversal and wildcard/path-based field exclusion; resolved regression test pollution during active patch cycles and significantly improved CI/CD build reliability across 8+ autonomous microservices teams.',
+          'Engineered a Java/Spring Boot snapshot testing utility using Jackson recursive schema traversal and path-based field exclusion, stabilizing CI/CD across 8+ microservices teams.',
         impactTag: 'CI/CD Reliability',
       },
       {
         anchor: 'Zero-Downtime Monolith Migration:',
         description:
-          'Accelerated a critical platform migration from a legacy Node.js/TypeScript GraphQL monolith to Java/Spring Boot federated microservices as a top-3 code contributor; maintained 99.9% availability (zero downtime) across core customer profile and issuance domains.',
+          'Accelerated a zero-downtime migration from a Node.js/TypeScript GraphQL monolith to Java/Spring Boot federated microservices as a top-3 contributor at 99.9% availability.',
         impactTag: '99.9% Availability',
       },
       {
-        anchor: 'Distributed Graph Defect Resolution:',
+        anchor: 'Distributed Subgraph Defect Resolution:',
         description:
-          'Diagnosed and resolved a mission-critical distributed graph defect involving sub-graph type mapping mismatches where valid mutations returned null queries, averting platform-wide cascading failures across the federated ecosystem prior to production release.',
+          'Diagnosed and fixed a critical distributed subgraph type-mapping bug where valid mutations returned null queries, preventing cascading Tier 0 platform failures prior to release.',
         impactTag: 'Zero Prod Outages',
       },
       {
-        anchor: 'Tier-0 E2E Test Automation:',
+        anchor: 'Resolver Refactoring & Enablement:',
         description:
-          'Designed automated end-to-end regression and UI verification suites utilizing Java and Selenium WebDriver, establishing enterprise-grade test automation standards for Tier 0 financial applications.',
-      },
-      {
-        anchor: 'Customer-Centric Resolver Evolution:',
-        description:
-          'Refactored complex GraphQL resolvers and data mutations to align with customer-centric data access patterns during a massive account-to-customer architecture evolution; partnered with SRE, Product, and Enterprise Architecture teams to ensure seamless E3 production deployments.',
-      },
-      {
-        anchor: 'Cross-Functional Domain Enablement:',
-        description:
-          'Served as technical domain expert for cross-functional engineers; built shared Postman collections, debugging runbooks, and deep-dive documentation that decreased engineering onboarding ramp time and eliminated team operational bottlenecks.',
+          'Refactored GraphQL resolvers for an account-to-customer migration; partnered with SRE on Splunk telemetry and E3 rollouts, and built Java/JUnit regression suites and onboarding runbooks.',
       },
     ],
     technologies: [
@@ -64,7 +54,6 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       'Node.js',
       'TypeScript',
       'Jackson',
-      'Selenium WebDriver',
       'JUnit',
       'Splunk',
       'Jenkins',
@@ -75,7 +64,7 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
     company: 'BAE Systems',
     role: 'Full Stack Developer',
     location: 'New York, NY',
-    period: 'Jul 2021 – Aug 2022',
+    period: 'July 2021 – August 2022',
     domain: 'defense',
     domainLabel: 'Defense & High-Security Portal',
     headerMetrics: [
@@ -85,21 +74,21 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
     ],
     bullets: [
       {
-        anchor: 'Rapid Core API Ownership:',
-        description:
-          'Assumed full ownership of critical backend APIs within two weeks of onboarding following a senior engineer departure; stabilized Hapi.js, Express.js, TypeScript, and React/Redux services handling resume processing, security clearance verification, and candidate matching for a high-security military job portal serving 1M+ active users.',
-        impactTag: '1M+ Active Users',
-      },
-      {
         anchor: '70% API Latency Reduction:',
         description:
-          'Optimized backend API response times by 70% (reducing average latency from 800ms to 240ms) by diagnosing and eliminating N+1 query patterns in PostgreSQL candidate status lookups, implementing batch SQL queries, and refactoring Node.js and Express.js route handlers.',
+          'Cut backend API latency by 70% (800ms to 240ms) by eliminating PostgreSQL N+1 query patterns with batched SQL queries and refactored Node.js/Express.js route handlers.',
         impactTag: '800ms → 240ms',
+      },
+      {
+        anchor: 'Rapid Core API Ownership:',
+        description:
+          'Assumed ownership of backend APIs (Node.js, TypeScript, Express, Hapi.js, React/Redux) within two weeks, supporting resume processing and clearance verification for 1M+ active users.',
+        impactTag: '1M+ Active Users',
       },
       {
         anchor: 'Security Hardening & OpenAPI Standardization:',
         description:
-          'Standardized RESTful API documentation across all endpoints using Swagger/OpenAPI, hardened document upload pipelines with OAuth 2.0 and JWT authentication, and implemented structured error handling that reduced production incident tickets by over 30%.',
+          'Documented REST APIs with OpenAPI/Swagger, hardened document uploads with OAuth 2.0/JWT, and added structured error handling that cut production incident tickets by over 30%.',
         impactTag: '-30% Incidents',
       },
     ],
@@ -121,7 +110,7 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
     company: 'Wells Fargo',
     role: 'Software Engineer Associate',
     location: 'New York, NY',
-    period: 'Jul 2020 – Jul 2021',
+    period: 'July 2020 – July 2021',
     domain: 'fintech',
     domainLabel: 'Enterprise Banking & Batch Infrastructure',
     headerMetrics: [
@@ -133,20 +122,14 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       {
         anchor: 'Mainframe-to-Microservices Migration:',
         description:
-          'Executed technical migration tasks transitioning core batch processing architectures from legacy mainframe COBOL systems to modern Java/Spring Batch microservices, successfully supporting the reliable processing of 1M+ accounts and 500K+ daily transactions.',
+          'Migrated legacy mainframe COBOL batch jobs to Java, Spring Boot, and Spring Batch microservices processing 1M+ accounts and 500K+ daily transactions; built onboarding runbooks.',
         impactTag: '500K+ Daily Txns',
-      },
-      {
-        anchor: 'Engineering Onboarding & Runbooks:',
-        description:
-          'Created internal codebase onboarding tools and comprehensive architectural runbooks, reducing new-hire engineer ramp-up time and dismantling long-standing knowledge silos.',
       },
     ],
     technologies: [
       'Java',
       'Spring Boot',
       'Spring Batch',
-      'DB2',
       'Microservices',
       'JUnit',
       'Jenkins',
@@ -157,31 +140,20 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
     company: 'StrongArm Technologies',
     role: 'Software Engineer Intern',
     location: 'Brooklyn, NY',
-    period: 'Jan 2020 – Jun 2020',
+    period: 'January 2020 – June 2020',
     domain: 'iot-enterprise',
     domainLabel: 'Industrial IoT & Telemetry',
     headerMetrics: [
       '10,000+ Active Workers (Walmart)',
-      '-60% CI/CD Overhead',
-      'Real-Time Sensor Ingestion',
+      '-60% Deploy Time',
+      '-35% QA Overhead',
     ],
     bullets: [
       {
-        anchor: 'Enterprise IoT Safety Engine:',
+        anchor: 'Enterprise IoT Safety Engine & CI/CD:',
         description:
-          'Developed a Python and SQLAlchemy backend engine for an enterprise IoT worker safety posture-tracking dashboard deployed across a Walmart partnership supporting 50+ operations managers and 10,000+ active industrial workers.',
+          'Built Python/SQLAlchemy REST APIs for a Walmart IoT safety platform serving 10,000+ workers; automated Docker/Pytest CI/CD pipelines, cutting deploy time by 60% and QA overhead by 35%.',
         impactTag: '10K+ IoT Workers',
-      },
-      {
-        anchor: 'High-Throughput Sensor Ingestion APIs:',
-        description:
-          'Designed scalable RESTful APIs and PostgreSQL data models optimized for high-throughput IoT sensor data ingestion and real-time streaming posture analytics.',
-      },
-      {
-        anchor: 'Docker & Pytest CI/CD Automation:',
-        description:
-          'Automated build, test, and deployment workflows by building CI/CD pipelines with Docker and Pytest, cutting deployment time by 60% and reducing QA overhead by 35%.',
-        impactTag: '-60% Deploy Time',
       },
     ],
     technologies: [
@@ -192,41 +164,6 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       'Docker',
       'Pytest',
       'CI/CD Automation',
-    ],
-  },
-  {
-    id: 'abh-pharma',
-    company: 'ABH Pharma',
-    role: 'Contract Web Developer',
-    location: 'Brentwood, NY',
-    period: 'Jan 2019 – Jun 2019',
-    domain: 'iot-enterprise',
-    domainLabel: 'Supply Chain & Operations Platform',
-    headerMetrics: [
-      '20+ Operations Staff Onboarded',
-      '100% Spreadsheet Elimination',
-      'Automated Excel → JSON ETL',
-    ],
-    bullets: [
-      {
-        anchor: 'Full-Stack MERN Operations Platform:',
-        description:
-          'Designed and deployed a full-stack MERN data management platform that replaced highly inefficient shared spreadsheet workflows for 20+ operations employees, completely eliminating inventory version data divergence.',
-        impactTag: 'Zero Data Divergence',
-      },
-      {
-        anchor: 'Automated Excel-to-MongoDB Ingestion Engine:',
-        description:
-          'Built an automated data processing engine to transform arbitrary Excel datasets into cleanly structured JSON documents for MongoDB storage, eliminating manual entry anomalies.',
-      },
-    ],
-    technologies: [
-      'MongoDB',
-      'Express.js',
-      'React',
-      'Node.js',
-      'JavaScript (ES6+)',
-      'REST APIs',
     ],
   },
 ];

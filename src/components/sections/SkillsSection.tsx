@@ -108,7 +108,7 @@ export const SkillsSection: React.FC = () => {
                   onClick={() => setActiveCategory(category.id)}
                   className={`px-3.5 py-2 rounded-xl text-xs font-medium transition-all flex items-center gap-2 ${
                     isSelected
-                      ? 'bg-apple-blue text-white shadow-[0_4px_16px_rgba(0,113,227,0.4)]'
+                      ? 'bg-apple-blue text-white shadow-[0_4px_16px_rgba(15,118,82,0.4)]'
                       : 'text-apple-gray-300 hover:text-white hover:bg-white/[0.05]'
                   }`}
                 >
@@ -188,7 +188,7 @@ export const SkillsSection: React.FC = () => {
                 className={`cursor-pointer p-4 rounded-2xl border transition-all duration-300 ${
                   isHighlighted
                     ? activeCategory !== 'all'
-                      ? 'bg-apple-blue/[0.12] border-apple-azure/50 shadow-[0_8px_30px_rgba(0,113,227,0.18)] scale-[1.01]'
+                      ? 'bg-apple-blue/[0.12] border-apple-azure/50 shadow-[0_8px_30px_rgba(15,118,82,0.18)] scale-[1.01]'
                       : 'bg-white/[0.03] hover:bg-white/[0.06] border-white/[0.08] hover:border-apple-azure/30'
                     : 'bg-white/[0.01] border-white/[0.04] opacity-35 hover:opacity-75'
                 }`}
