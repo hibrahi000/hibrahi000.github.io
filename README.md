@@ -2,7 +2,7 @@
 
 **Software Engineer** with **6+ years of experience** building backend services, federated APIs, and full-stack applications across **American Express**, **BAE Systems**, and **Wells Fargo**.
 
-📍 **Based in Suwanee, GA** · Open to **Mid-Level & Senior roles**, **Remote (US)**, and **Relocation**
+📍 **Based in New York Metro (NJ/NY)** · Open to **Mid-Level & Senior roles**, **Atlanta (GA)**, **Remote (US)**, and **Relocation**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hibrahi000.github.io-0F7652?style=for-the-badge&logo=safari&logoColor=white)](https://hibrahi000.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hashmat--ibrahimi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hashmat-ibrahimi)

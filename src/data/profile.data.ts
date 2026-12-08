@@ -13,8 +13,8 @@ export const PROFILE_DATA: ProfileData = {
   name: 'Hashmat Ibrahimi',
   headline: 'Software Engineer — Backend, Distributed Systems & Full Stack',
   targetRoles: 'Mid-Level to Senior Software Engineer (Backend / Full Stack)',
-  location: 'Suwanee, GA',
-  availability: 'Open to Mid-Level & Senior Roles • Georgia, Remote (US) & Relocation',
+  location: 'New York Metro',
+  availability: 'Open to Mid-Level & Senior Roles • NYC/NJ, Atlanta, Remote (US) & Relocation',
   yearsOfExperience: '6+ Years',
   summary:
     'Software Engineer with 6+ years of experience building backend services, distributed APIs, and full-stack applications in TypeScript, Node.js, Java/Spring Boot, React, and PostgreSQL. At American Express, I built shared GraphQL validation and Spring Boot testing utilities used across 8+ teams on Tier 0 services. Previously at BAE Systems and Wells Fargo, I cut backend API latency by 70% and migrated legacy COBOL batch workloads to Spring Boot microservices.',

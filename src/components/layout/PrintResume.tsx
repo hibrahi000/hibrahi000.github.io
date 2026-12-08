@@ -18,7 +18,7 @@ export const PrintResume: React.FC = () => {
           Software Engineer | Backend, Distributed Systems &amp; Full Stack
         </p>
         <p className="text-[9.5px] text-[#374151] mt-1">
-          Suwanee, GA (Open to Remote US &amp; Relocation) | {PROFILE_DATA.contact.phone} |{' '}
+          New York Metro (Open to Atlanta, GA, Remote US &amp; Relocation) | {PROFILE_DATA.contact.phone} |{' '}
           {PROFILE_DATA.contact.email.toLowerCase()}
         </p>
         <p className="text-[9.5px] text-[#0F7652] mt-0.5">
