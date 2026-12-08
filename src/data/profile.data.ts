@@ -42,8 +42,8 @@ export const PROFILE_DATA: ProfileData = {
     'Express.js',
     'PostgreSQL',
     'React',
-    'AWS (EC2, ECS, Lambda, S3, RDS)',
-    'Docker & CI/CD',
+    'GitHub Actions & CI/CD',
+    'Docker & Cloud Pods',
   ],
   recruiterMetrics: [
     {

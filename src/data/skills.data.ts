@@ -141,12 +141,11 @@ export const SKILLS_DATA: SkillItem[] = [
 
   // Backend & Architecture
   {
-    name: 'AWS (EC2, ECS, Lambda, S3, RDS, CloudWatch)',
+    name: 'AWS',
     category: 'backend-architecture',
     categoryLabel: 'Backend & Architecture',
-    level: 'Core',
-    context: 'Cloud-native services, serverless compute, containerized deployments, observability & managed databases',
-    isPrimarySpotlight: true,
+    level: 'Production',
+    context: 'Cloud fundamentals, S3 object storage patterns & containerized service architecture',
   },
   {
     name: 'GraphQL (Apollo Federation)',
@@ -305,8 +304,8 @@ export const SKILLS_DATA: SkillItem[] = [
     name: 'GitHub Actions',
     category: 'testing-cicd',
     categoryLabel: 'Testing & CI/CD',
-    level: 'Production',
-    context: 'Automated build, type-check, test & zero-downtime deployment workflows',
+    level: 'Core',
+    context: 'Automated build, type-check, snapshot testing & CI/CD release workflows (Amex, personal projects)',
   },
   {
     name: 'Jenkins',
@@ -320,7 +319,8 @@ export const SKILLS_DATA: SkillItem[] = [
     category: 'testing-cicd',
     categoryLabel: 'Testing & CI/CD',
     level: 'Core',
-    context: 'Containerized microservice environments & reproducible CI test runners',
+    context: 'Containerized microservice environments, scheduled pod releases & reproducible CI/CD pipelines',
+    isPrimarySpotlight: true,
   },
   {
     name: 'CI/CD Pipeline Automation',
@@ -371,7 +371,7 @@ export const SKILLS_DATA: SkillItem[] = [
     category: 'security-monitoring',
     categoryLabel: 'Security & Monitoring',
     level: 'Production',
-    context: 'Distributed trace analysis, anomaly alerting & E3 production diagnostics',
+    context: 'Distributed trace analysis, anomaly alerting & scheduled pod release diagnostics',
   },
   {
     name: 'Swagger / OpenAPI',

@@ -26,13 +26,13 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       {
         anchor: 'Java/Spring Boot Snapshot Utility:',
         description:
-          'Created a Java/Spring Boot snapshot testing utility using Jackson recursive schema traversal and path-based field exclusion, used in CI/CD pipelines across 8+ microservices teams.',
+          'Created a Java/Spring Boot snapshot testing utility (Jackson recursive traversal, path-based field exclusion) that stopped noisy regression diffs in GitHub CI/CD across 8+ teams.',
         impactTag: 'CI/CD Reliability',
       },
       {
         anchor: 'Zero-Downtime Monolith Migration:',
         description:
-          'Contributed as a top-3 committer to a zero-downtime migration from a Node.js/TypeScript GraphQL monolith to Java/Spring Boot federated microservices at 99.9% availability.',
+          'Contributed as a top-3 committer to a zero-downtime Node.js/TypeScript monolith to Java/Spring Boot migration across customer profile and card issuance services at 99.9% availability.',
         impactTag: '99.9% Availability',
       },
       {
@@ -42,9 +42,9 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
         impactTag: 'Zero Prod Outages',
       },
       {
-        anchor: 'Resolver Refactoring & Enablement:',
+        anchor: 'Resolver Refactoring & Releases:',
         description:
-          'Refactored GraphQL resolvers for an account-to-customer migration; worked with SRE on Splunk telemetry and E3 rollouts, and added Java/JUnit regression tests and onboarding runbooks.',
+          'Refactored GraphQL resolvers for an account-to-customer migration; coordinated scheduled pod releases with SRE via Splunk telemetry, and added Java/JUnit regression tests and runbooks.',
       },
     ],
     technologies: [
@@ -55,8 +55,9 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       'TypeScript',
       'Jackson',
       'JUnit',
+      'GitHub Actions',
+      'CI/CD',
       'Splunk',
-      'Jenkins',
     ],
   },
   {
@@ -76,19 +77,19 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       {
         anchor: '70% API Latency Reduction:',
         description:
-          'Cut backend API latency by 70% (800ms to 240ms) by eliminating PostgreSQL N+1 query patterns with batched SQL queries and refactored Node.js/Express.js route handlers.',
+          'Cut backend API latency by 70% (800ms to 240ms) by eliminating PostgreSQL N+1 query patterns with batched SQL queries and cleaner Node.js/Express.js route handlers.',
         impactTag: '800ms → 240ms',
       },
       {
         anchor: 'Rapid Core API Ownership:',
         description:
-          'Took ownership of backend APIs (Node.js, TypeScript, Express, Hapi.js, React/Redux) within two weeks, supporting resume processing and clearance verification for 1M+ active users.',
+          'Took over backend APIs (Node.js, TypeScript, Express, Hapi.js, React/Redux) within two weeks after a senior engineer left, supporting resume and clearance flows for 1M+ active users.',
         impactTag: '1M+ Active Users',
       },
       {
         anchor: 'Security Hardening & OpenAPI Standardization:',
         description:
-          'Documented REST APIs with OpenAPI/Swagger, hardened document uploads with OAuth 2.0/JWT, and added structured error handling that cut production incident tickets by over 30%.',
+          'Documented REST APIs with OpenAPI/Swagger, hardened document uploads with OAuth 2.0/JWT, and added structured error handling that reduced production incident tickets by over 30%.',
         impactTag: '-30% Incidents',
       },
     ],
@@ -122,7 +123,7 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       {
         anchor: 'Mainframe-to-Microservices Migration:',
         description:
-          'Migrated legacy mainframe COBOL batch jobs to Java, Spring Boot, and Spring Batch microservices processing 1M+ accounts and 500K+ daily transactions; built onboarding runbooks.',
+          'Migrated legacy mainframe COBOL batch jobs to Java, Spring Boot, and Spring Batch microservices processing 1M+ accounts and 500K+ daily transactions; wrote onboarding runbooks.',
         impactTag: '500K+ Daily Txns',
       },
     ],
@@ -152,7 +153,7 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       {
         anchor: 'Enterprise IoT Safety Engine & CI/CD:',
         description:
-          'Built Python/SQLAlchemy REST APIs for a Walmart IoT safety platform serving 10,000+ workers; automated Docker/Pytest CI/CD pipelines, cutting deploy time by 60% and QA overhead by 35%.',
+          'Developed Python/SQLAlchemy REST APIs for a Walmart IoT safety platform serving 10,000+ workers; automated Docker/Pytest pipelines, lowering deploy time by 60% and QA overhead by 35%.',
         impactTag: '10K+ IoT Workers',
       },
     ],

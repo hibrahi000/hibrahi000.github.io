@@ -34,7 +34,7 @@ export const PrintResume: React.FC = () => {
         <p className="text-[#111827]">
           Software Engineer with 6+ years of experience building backend APIs, Federated GraphQL
           services, and full-stack applications in TypeScript, Node.js, Java/Spring Boot, React,
-          PostgreSQL, and AWS. Built shared validation and testing libraries used by 8+ teams at
+          PostgreSQL, and Docker. Built shared validation and testing libraries used by 8+ teams at
           American Express and cut API latency by 70% at BAE Systems.
         </p>
       </section>

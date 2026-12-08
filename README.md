@@ -18,7 +18,7 @@ I build backend services, distributed APIs, and internal developer tooling: Fede
 
 - **Languages & Frontend:** TypeScript, JavaScript, Java, Python, React, React Native
 - **Backend & APIs:** Node.js, GraphQL (Apollo Federation), Java / Spring Boot, Express.js, FastAPI, REST
-- **Data & Cloud:** PostgreSQL, Prisma ORM, SQL Performance Tuning, AWS (S3, Lambda, CloudWatch, ECS/SQS), Docker, CI/CD (GitHub Actions)
+- **Data & Cloud:** PostgreSQL, Prisma ORM, SQL Performance Tuning, Docker, Containerized Cloud, CI/CD (GitHub Actions), Splunk, AWS
 
 ---
 

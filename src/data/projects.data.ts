@@ -10,7 +10,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     category: 'Distributed Backend & Mobile Platform',
     repositoryUrl: 'https://github.com/hibrahi000/fitcheck',
     summary:
-      'Built a React Native (Expo), TypeScript/Node.js, and Prisma/PostgreSQL app (JWT/bcrypt auth, Zod validation) with a Python/FastAPI Tesseract OCR and OpenAI Vision service to parse and normalize brand size charts.',
+      'Designed a React Native (Expo), TypeScript/Node.js, and Prisma/PostgreSQL app (JWT/bcrypt auth, Zod validation) with a Python/FastAPI Tesseract OCR and OpenAI Vision service to parse and normalize brand size charts.',
     highlights: [
       {
         anchor: 'Hybrid OCR + Vision Microservice:',
@@ -51,7 +51,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     category: 'Financial Engineering & Full-Stack Platform',
     repositoryUrl: 'https://github.com/hibrahi000/annuities-payout',
     summary:
-      'Built a TypeScript, Node.js, React, and PostgreSQL payout dashboard and API using integer-cent amortization math, ACID transaction and idempotency patterns, and GitHub Actions CI.',
+      'Implemented a TypeScript, Node.js, React, and PostgreSQL payout dashboard and API using integer-cent amortization math, ACID transaction and idempotency patterns, and GitHub Actions CI.',
     highlights: [
       {
         anchor: 'Integer-Cent & Decimal Financial Precision:',
