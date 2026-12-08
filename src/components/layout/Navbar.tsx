@@ -240,7 +240,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
         </div>
 
-        {/* Mobile Dropdown Drawer — Overlay positioned so sticky header height never shifts */}
+        {/* Mobile dropdown drawer */}
         {mobileMenuOpen && (
           <nav
             id="mobile-navigation-drawer"

@@ -5,10 +5,7 @@ import { PROFILE_DATA } from '../../data/profile.data';
 import { PROJECTS_DATA } from '../../data/projects.data';
 import { SKILL_CATEGORIES, SKILLS_DATA } from '../../data/skills.data';
 
-/**
- * Dedicated Print-Only ATS Single-Column Resume View.
- * Matches the emerald-accent 1-page master resume format when printed via `window.print()`.
- */
+// Print-only single-column resume layout (shown via @media print)
 export const PrintResume: React.FC = () => {
   return (
     <div className="hidden print-only max-w-[7.5in] mx-auto px-4 py-2 text-[#111827] bg-white font-sans text-[10.5px] leading-[1.32]">
@@ -35,9 +32,9 @@ export const PrintResume: React.FC = () => {
           Summary
         </h2>
         <p className="text-[#111827]">
-          Software Engineer with 6+ years of experience building high-scale backend APIs,
-          Federated GraphQL platforms, and full-stack systems in TypeScript, Node.js, Java/Spring
-          Boot, React, PostgreSQL, and AWS. Built platform standards adopted across 8+ teams at
+          Software Engineer with 6+ years of experience building backend APIs, Federated GraphQL
+          services, and full-stack applications in TypeScript, Node.js, Java/Spring Boot, React,
+          PostgreSQL, and AWS. Built shared validation and testing libraries used by 8+ teams at
           American Express and cut API latency by 70% at BAE Systems.
         </p>
       </section>

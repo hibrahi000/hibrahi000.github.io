@@ -1,8 +1,8 @@
 # Hashmat Ibrahimi
 
-**Senior Software Engineer** with **6+ years of experience** designing high-scale backend systems, federated APIs, and full-stack platforms across **American Express**, **BAE Systems**, and **Wells Fargo**.
+**Software Engineer** with **6+ years of experience** building backend services, federated APIs, and full-stack applications across **American Express**, **BAE Systems**, and **Wells Fargo**.
 
-📍 **Based in Suwanee, GA** · Open to **Remote (US)** and **relocation for strong growth roles**
+📍 **Based in Suwanee, GA** · Open to **Mid-Level & Senior roles**, **Remote (US)**, and **Relocation**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hibrahi000.github.io-0F7652?style=for-the-badge&logo=safari&logoColor=white)](https://hibrahi000.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hashmat--ibrahimi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hashmat-ibrahimi)
@@ -12,7 +12,7 @@
 
 ## About Me
 
-I specialize in building reliable, low-latency distributed systems and developer-friendly platform tooling—from Tier 0 Federated GraphQL subgraphs adopted across 8+ teams at **American Express**, to high-throughput PostgreSQL API optimization (cutting latency by 70%) at **BAE Systems**, and legacy mainframe modernization at **Wells Fargo**.
+I build backend services, distributed APIs, and internal developer tooling: Federated GraphQL subgraphs adopted across 8+ teams at **American Express**, PostgreSQL query optimization (70% lower API latency) at **BAE Systems**, and mainframe batch migrations at **Wells Fargo**.
 
 ### Core Tech Stack
 

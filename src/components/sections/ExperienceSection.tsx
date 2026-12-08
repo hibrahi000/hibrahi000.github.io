@@ -115,7 +115,7 @@ export const ExperienceSection: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Key Quantitative Role Callouts (Instant Recruiter Scan) */}
+                {/* Role impact badges */}
                 <div className="py-4 border-b border-white/[0.06] flex flex-wrap items-center gap-2">
                   <span className="text-[11px] font-mono uppercase tracking-wider text-apple-gray-400 mr-1 flex items-center gap-1">
                     <Sparkles className="w-3 h-3 text-apple-azure" />
@@ -128,7 +128,7 @@ export const ExperienceSection: React.FC = () => {
                   ))}
                 </div>
 
-                {/* Scannable Bullets with Bold Impact Anchors */}
+                {/* Experience bullets */}
                 <ul className="mt-6 space-y-4">
                   {role.bullets.map((bullet, idx) => (
                     <li

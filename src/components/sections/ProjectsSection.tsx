@@ -16,7 +16,7 @@ export const ProjectsSection: React.FC = () => {
         <SectionHeader
           eyebrow="03 • Featured Systems & Product Engineering"
           title="Featured Systems & Architectures"
-          subtitle="Engineered full-stack and distributed backend systems showcasing real-world domain modeling, type-safe API services, financial math, and database design."
+          subtitle="Full-stack and backend projects covering domain modeling, type-safe APIs, financial math, and PostgreSQL design."
         />
 
         <div className="space-y-8">
@@ -58,7 +58,7 @@ export const ProjectsSection: React.FC = () => {
                 {project.summary}
               </p>
 
-              {/* 3 Key Architectural Pillars */}
+              {/* Project highlights */}
               <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
                 {project.highlights.map((item) => (
                   <div

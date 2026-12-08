@@ -17,14 +17,14 @@ export const PROFILE_DATA: ProfileData = {
   availability: 'Open to Mid-Level & Senior Roles • Georgia, Remote (US) & Relocation',
   yearsOfExperience: '6+ Years',
   summary:
-    'Software Engineer with 6+ years of experience specializing in high-scale backend engineering, distributed systems, and core platform tooling across Node.js, TypeScript, Java/Spring Boot, and Federated GraphQL architectures. Proven track record of designing platform-standard software infrastructure adopted across 8+ engineering teams at American Express, securing Tier 0 platforms serving millions of users. Expert in performance optimization, having cut API latency by 70% at BAE Systems, and executing zero-downtime microservices migrations. Collaborative technical contributor who drives end-to-end feature ownership, builds robust test automation frameworks, and eliminates cross-team knowledge silos.',
+    'Software Engineer with 6+ years of experience building backend services, distributed APIs, and full-stack applications in TypeScript, Node.js, Java/Spring Boot, React, and PostgreSQL. At American Express, I built shared GraphQL validation and Spring Boot testing utilities used across 8+ teams on Tier 0 services. Previously at BAE Systems and Wells Fargo, I cut backend API latency by 70% and migrated legacy COBOL batch workloads to Spring Boot microservices.',
   valueProposition: {
     eyebrow: 'Backend & Distributed Systems Engineering',
     titlePrefix: 'Engineering resilient,',
     titleHighlight: 'high-throughput backend platforms',
     titleSuffix: 'built for scale.',
     description:
-      '6+ years delivering mission-critical microservices, Federated GraphQL subgraphs, and automated testing infrastructure across American Express, BAE Systems, and Wells Fargo.',
+      '6+ years building backend microservices, Federated GraphQL subgraphs, and automated test tooling across American Express, BAE Systems, and Wells Fargo.',
   },
   contact: {
     phone: '516-322-8400',

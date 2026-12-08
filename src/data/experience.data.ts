@@ -20,31 +20,31 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       {
         anchor: 'ISO 3166-1 GraphQL Scalar Standard:',
         description:
-          'Architected a custom GraphQL scalar (Node.js, Apollo Federation) for ISO 3166-1 address validation, adopted by 8+ federated teams to support UK, India, and France KYC compliance.',
+          'Built a custom GraphQL scalar (Node.js, Apollo Federation) for ISO 3166-1 address validation, adopted by 8+ federated teams for UK, India, and France KYC compliance.',
         impactTag: '8+ Teams Standard',
       },
       {
         anchor: 'Java/Spring Boot Snapshot Utility:',
         description:
-          'Engineered a Java/Spring Boot snapshot testing utility using Jackson recursive schema traversal and path-based field exclusion, stabilizing CI/CD across 8+ microservices teams.',
+          'Created a Java/Spring Boot snapshot testing utility using Jackson recursive schema traversal and path-based field exclusion, used in CI/CD pipelines across 8+ microservices teams.',
         impactTag: 'CI/CD Reliability',
       },
       {
         anchor: 'Zero-Downtime Monolith Migration:',
         description:
-          'Accelerated a zero-downtime migration from a Node.js/TypeScript GraphQL monolith to Java/Spring Boot federated microservices as a top-3 contributor at 99.9% availability.',
+          'Contributed as a top-3 committer to a zero-downtime migration from a Node.js/TypeScript GraphQL monolith to Java/Spring Boot federated microservices at 99.9% availability.',
         impactTag: '99.9% Availability',
       },
       {
         anchor: 'Distributed Subgraph Defect Resolution:',
         description:
-          'Diagnosed and fixed a critical distributed subgraph type-mapping bug where valid mutations returned null queries, preventing cascading Tier 0 platform failures prior to release.',
+          'Diagnosed and fixed a distributed subgraph type-mapping bug where valid mutations returned null query results, catching a Tier 0 regression before release.',
         impactTag: 'Zero Prod Outages',
       },
       {
         anchor: 'Resolver Refactoring & Enablement:',
         description:
-          'Refactored GraphQL resolvers for an account-to-customer migration; partnered with SRE on Splunk telemetry and E3 rollouts, and built Java/JUnit regression suites and onboarding runbooks.',
+          'Refactored GraphQL resolvers for an account-to-customer migration; worked with SRE on Splunk telemetry and E3 rollouts, and added Java/JUnit regression tests and onboarding runbooks.',
       },
     ],
     technologies: [
@@ -82,7 +82,7 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       {
         anchor: 'Rapid Core API Ownership:',
         description:
-          'Assumed ownership of backend APIs (Node.js, TypeScript, Express, Hapi.js, React/Redux) within two weeks, supporting resume processing and clearance verification for 1M+ active users.',
+          'Took ownership of backend APIs (Node.js, TypeScript, Express, Hapi.js, React/Redux) within two weeks, supporting resume processing and clearance verification for 1M+ active users.',
         impactTag: '1M+ Active Users',
       },
       {

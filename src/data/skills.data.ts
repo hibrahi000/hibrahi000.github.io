@@ -313,7 +313,7 @@ export const SKILLS_DATA: SkillItem[] = [
     category: 'testing-cicd',
     categoryLabel: 'Testing & CI/CD',
     level: 'Production',
-    context: 'Enterprise multi-environment CI/CD orchestration across 8+ microservices teams',
+    context: 'Multi-environment CI/CD build and release pipelines across 8+ microservices teams',
   },
   {
     name: 'Docker',

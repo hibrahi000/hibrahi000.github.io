@@ -43,7 +43,7 @@ export const SkillsSection: React.FC = () => {
           subtitle="Select an engineering domain to highlight relevant capabilities across backend runtimes, distributed architectures, databases, and automated delivery pipelines."
         />
 
-        {/* Core Production Stack Spotlight Bento */}
+        {/* Core stack spotlight */}
         <BentoCard accentGlow="cyan" className="p-6 sm:p-7">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-white/[0.08]">
             <div className="flex items-center gap-2.5">
