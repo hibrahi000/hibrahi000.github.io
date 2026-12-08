@@ -227,7 +227,7 @@ export const SKILLS_DATA: SkillItem[] = [
     category: 'databases-orms',
     categoryLabel: 'Databases & ORMs',
     level: 'Production',
-    context: 'Document data modeling & automated Excel-to-JSON ingestion pipelines (ABH Pharma)',
+    context: 'Document data modeling, aggregation queries & automated JSON ingestion pipelines',
   },
   {
     name: 'DB2',

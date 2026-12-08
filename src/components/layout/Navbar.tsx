@@ -114,7 +114,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               <span className="text-sm font-semibold tracking-tight text-white flex items-center gap-2 truncate">
                 <span className="truncate">{PROFILE_DATA.name}</span>
                 <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-mono bg-apple-emerald/12 text-apple-emerald border border-apple-emerald/25 flex-shrink-0">
-                  7+ YRS EXP
+                  6+ YRS EXP
                 </span>
               </span>
               <span className="text-[10px] sm:text-[11px] text-apple-gray-400 font-mono truncate">

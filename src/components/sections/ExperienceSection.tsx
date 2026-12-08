@@ -7,10 +7,10 @@ import { BentoCard } from '../ui/BentoCard';
 import { SectionHeader } from '../ui/SectionHeader';
 
 const DOMAIN_FILTERS: { id: ExperienceDomain; label: string }[] = [
-  { id: 'all', label: 'All Experience (5 Roles)' },
+  { id: 'all', label: `All Experience (${EXPERIENCE_DATA.length} Roles)` },
   { id: 'fintech', label: 'Enterprise Fintech (Amex & Wells Fargo)' },
   { id: 'defense', label: 'Defense & Security (BAE Systems)' },
-  { id: 'iot-enterprise', label: 'IoT & Operations (StrongArm & ABH)' },
+  { id: 'iot-enterprise', label: 'Industrial IoT (StrongArm)' },
 ];
 
 export const ExperienceSection: React.FC = () => {
@@ -30,7 +30,7 @@ export const ExperienceSection: React.FC = () => {
         <SectionHeader
           eyebrow="01 • Career Track Record"
           title="Professional Engineering Experience"
-          subtitle="7+ years delivering resilient backend architectures, federated GraphQL platforms, and high-throughput microservices across Tier-0 financial, defense, and enterprise organizations."
+          subtitle="6+ years delivering resilient backend architectures, federated GraphQL platforms, and high-throughput microservices across Tier-0 financial, defense, and enterprise organizations."
           rightSlot={
             <div
               role="tablist"

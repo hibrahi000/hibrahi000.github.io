@@ -15,20 +15,20 @@ export const PROFILE_DATA: ProfileData = {
   targetRoles: 'Mid-Level to Senior Software Engineer (Backend / Full Stack)',
   location: 'Suwanee, GA',
   availability: 'Open to Mid-Level & Senior Roles • Georgia, Remote (US) & Relocation',
-  yearsOfExperience: '7+ Years',
+  yearsOfExperience: '6+ Years',
   summary:
-    'Software Engineer with 7+ years of experience specializing in high-scale backend engineering, distributed systems, and core platform tooling across Node.js, TypeScript, Java/Spring Boot, and Federated GraphQL architectures. Proven track record of designing platform-standard software infrastructure adopted across 8+ engineering teams at American Express, securing Tier 0 platforms serving millions of users. Expert in performance optimization, having cut API latency by 70% at BAE Systems, and executing zero-downtime microservices migrations. Collaborative technical contributor who drives end-to-end feature ownership, builds robust test automation frameworks, and eliminates cross-team knowledge silos.',
+    'Software Engineer with 6+ years of experience specializing in high-scale backend engineering, distributed systems, and core platform tooling across Node.js, TypeScript, Java/Spring Boot, and Federated GraphQL architectures. Proven track record of designing platform-standard software infrastructure adopted across 8+ engineering teams at American Express, securing Tier 0 platforms serving millions of users. Expert in performance optimization, having cut API latency by 70% at BAE Systems, and executing zero-downtime microservices migrations. Collaborative technical contributor who drives end-to-end feature ownership, builds robust test automation frameworks, and eliminates cross-team knowledge silos.',
   valueProposition: {
     eyebrow: 'Backend & Distributed Systems Engineering',
     titlePrefix: 'Engineering resilient,',
     titleHighlight: 'high-throughput backend platforms',
     titleSuffix: 'built for scale.',
     description:
-      '7+ years delivering mission-critical microservices, Federated GraphQL subgraphs, and automated testing infrastructure across American Express, BAE Systems, and Wells Fargo.',
+      '6+ years delivering mission-critical microservices, Federated GraphQL subgraphs, and automated testing infrastructure across American Express, BAE Systems, and Wells Fargo.',
   },
   contact: {
     phone: '516-322-8400',
-    email: 'Hashmat.ibrahimi.21@gmail.com',
+    email: 'hashmat.ibrahimi.21@gmail.com',
     linkedinUrl: 'https://linkedin.com/in/hashmat-ibrahimi',
     linkedinHandle: 'linkedin.com/in/hashmat-ibrahimi',
     githubUrl: 'https://github.com/hibrahi000',

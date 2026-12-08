@@ -64,22 +64,22 @@ export const SkillsSection: React.FC = () => {
             </Badge>
           </div>
 
-          <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
             {spotlightSkills.map((skill) => (
               <div
                 key={skill.name}
                 onClick={() => setActiveCategory(skill.category)}
-                className="cursor-pointer group p-4 rounded-2xl bg-white/[0.03] hover:bg-apple-blue/10 border border-white/[0.07] hover:border-apple-azure/40 transition-all"
+                className="cursor-pointer group p-4 rounded-2xl bg-white/[0.03] hover:bg-apple-blue/10 border border-white/[0.07] hover:border-apple-azure/40 transition-all flex flex-col justify-between"
               >
-                <div className="flex items-center justify-between gap-2">
+                <div className="flex items-start justify-between gap-2">
                   <span className="text-sm font-bold text-white group-hover:text-apple-azure transition-colors">
                     {skill.name}
                   </span>
-                  <span className="px-2 py-0.5 rounded-full text-[10px] font-mono bg-apple-azure/15 text-apple-azure border border-apple-azure/30">
+                  <span className="shrink-0 px-2 py-0.5 rounded-full text-[10px] font-mono bg-apple-azure/15 text-apple-azure border border-apple-azure/30">
                     {skill.level}
                   </span>
                 </div>
-                <p className="mt-2 text-xs text-apple-gray-400 line-clamp-2 leading-relaxed">
+                <p className="mt-2 text-xs text-apple-gray-400 leading-relaxed">
                   {skill.context}
                 </p>
               </div>
@@ -88,11 +88,11 @@ export const SkillsSection: React.FC = () => {
         </BentoCard>
 
         {/* Category Filter Tabs + Real-time Search Bar */}
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-3">
           <div
             role="tablist"
             aria-label="Skill categories"
-            className="flex flex-wrap gap-1.5 p-1.5 rounded-2xl bg-white/[0.03] border border-white/[0.08]"
+            className="flex flex-wrap gap-1 p-1.5 rounded-2xl bg-white/[0.03] border border-white/[0.08]"
           >
             {SKILL_CATEGORIES.map((category) => {
               const isSelected = activeCategory === category.id;
@@ -106,13 +106,13 @@ export const SkillsSection: React.FC = () => {
                   role="tab"
                   aria-selected={isSelected}
                   onClick={() => setActiveCategory(category.id)}
-                  className={`px-3.5 py-2 rounded-xl text-xs font-medium transition-all flex items-center gap-2 ${
+                  className={`px-2.5 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap transition-all flex items-center gap-1.5 ${
                     isSelected
                       ? 'bg-apple-blue text-white shadow-[0_4px_16px_rgba(15,118,82,0.4)]'
                       : 'text-apple-gray-300 hover:text-white hover:bg-white/[0.05]'
                   }`}
                 >
-                  <span>{category.label}</span>
+                  <span>{category.id === 'all' ? 'All' : category.label}</span>
                   <span
                     className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono ${
                       isSelected
@@ -128,15 +128,15 @@ export const SkillsSection: React.FC = () => {
           </div>
 
           {/* Search Input */}
-          <div className="relative w-full lg:w-72">
-            <Search className="w-4 h-4 text-apple-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+          <div className="relative w-full xl:w-72 shrink-0">
+            <Search className="w-4 h-4 text-apple-gray-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Filter skill (e.g., GraphQL, Spring)..."
+              placeholder="Search skills (GraphQL, Spring)..."
               aria-label="Filter skills by keyword"
-              className="w-full pl-10 pr-9 py-2.5 rounded-2xl bg-white/[0.04] border border-white/[0.1] focus:border-apple-azure text-xs text-white placeholder:text-apple-gray-400 focus:outline-none transition-colors"
+              className="w-full pl-9 pr-8 py-2.5 rounded-2xl bg-white/[0.04] border border-white/[0.1] focus:border-apple-azure text-xs text-white placeholder:text-apple-gray-400 focus:outline-none transition-colors"
             />
             {searchQuery && (
               <button

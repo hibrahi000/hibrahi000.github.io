@@ -18,7 +18,7 @@ export const PrintResume: React.FC = () => {
           {PROFILE_DATA.name}
         </h1>
         <p className="text-[11px] font-semibold text-[#374151] mt-0.5">
-          Senior Software Engineer | Backend, Distributed Systems &amp; Full Stack
+          Software Engineer | Backend, Distributed Systems &amp; Full Stack
         </p>
         <p className="text-[9.5px] text-[#374151] mt-1">
           Suwanee, GA (Open to Remote US &amp; Relocation) | {PROFILE_DATA.contact.phone} |{' '}
@@ -35,7 +35,7 @@ export const PrintResume: React.FC = () => {
           Summary
         </h2>
         <p className="text-[#111827]">
-          Senior Software Engineer with 6+ years of experience building high-scale backend APIs,
+          Software Engineer with 6+ years of experience building high-scale backend APIs,
           Federated GraphQL platforms, and full-stack systems in TypeScript, Node.js, Java/Spring
           Boot, React, PostgreSQL, and AWS. Built platform standards adopted across 8+ teams at
           American Express and cut API latency by 70% at BAE Systems.
